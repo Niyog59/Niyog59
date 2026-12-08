@@ -11,7 +11,7 @@ of my work is Python and SQL: getting data in reliably, keeping it honest, and t
 something I can actually answer questions with.
 
 <!-- OBSERVATORY_STATS:START -->
-63 employer boards checked three times a day · 182 open jobs tracked right now · 232 jobs kept in total · requirements extracted on 203 of 203 kept postings (100%) · updated 2026-12-07
+63 employer boards checked three times a day · 182 open jobs tracked right now · 232 jobs kept in total · requirements extracted on 202 of 203 kept postings (100%) · updated 2026-12-07
 <!-- OBSERVATORY_STATS:END -->
 
 ## Job Observatory
