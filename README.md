@@ -11,7 +11,7 @@ of my work is Python and SQL: getting data in reliably, keeping it honest, and t
 something I can actually answer questions with.
 
 <!-- OBSERVATORY_STATS:START -->
-63 employer boards checked three times a day · 177 open jobs tracked right now · 244 jobs kept in total · requirements extracted on 197 of 197 kept postings (100%) · updated 2026-12-16
+63 employer boards checked three times a day · 176 open jobs tracked right now · 244 jobs kept in total · requirements extracted on 196 of 196 kept postings (100%) · updated 2026-12-17
 <!-- OBSERVATORY_STATS:END -->
 
 ## Job Observatory
@@ -42,7 +42,7 @@ I also tested Spark. I rebuilt three of the reporting models in PySpark and ran 
 ### What the job data shows
 
 <!-- OBSERVATORY_INSIGHTS:START -->
-Of the 177 open data, analytics, and software jobs I track in Dallas-Fort Worth, Houston, and remote-for-Texas (39 employers, collected through 2026-12-16), only 5% of those with a clear level are junior and 84% are senior or above. 24% mention generative AI. It is a small group of employers and a single snapshot, so it describes these listings, not the whole market.
+Of the 176 open data, analytics, and software jobs I track in Dallas-Fort Worth, Houston, and remote-for-Texas (38 employers, collected through 2026-12-17), only 5% of those with a clear level are junior and 84% are senior or above. 24% mention generative AI. It is a small group of employers and a single snapshot, so it describes these listings, not the whole market.
 <!-- OBSERVATORY_INSIGHTS:END -->
 
 ## Other projects
